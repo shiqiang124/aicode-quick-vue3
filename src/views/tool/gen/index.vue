@@ -213,7 +213,7 @@ function handleGenTable(row: GenTable) {
       proxy.$modal.msgSuccess("成功生成到自定义路径：" + row.genPath)
     })
   } else {
-    const zipName = Array.isArray(tbNames) ? "aicode.zip" : tbNames + ".zip"
+    const zipName = Array.isArray(tbNames) ? "aiquick.zip" : tbNames + ".zip"
     proxy.$download.zip("/tool/gen/batchGenCode?tables=" + tbNames, zipName)
   }
 }
